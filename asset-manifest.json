@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.3eff892e.css",
-    "main.js": "/static/js/main.6a5908b6.js",
+    "main.css": "/static/css/main.aa3ca233.css",
+    "main.js": "/static/js/main.57c6fd07.js",
     "static/media/SoundVeil.png": "/static/media/SoundVeil.3c98bf33fedaf8cdc719.png",
     "static/media/website.png": "/static/media/website.1313fd61c46b6e1d2273.png",
     "static/media/stubook_master.png": "/static/media/stubook_master.58cce9016cde0a317c51.png",
@@ -16,11 +16,11 @@
     "static/media/cardiq.png": "/static/media/cardiq.2831a8feffc8ff333846.png",
     "static/media/quantara.png": "/static/media/quantara.d7624ae690f49d7744bd.png",
     "index.html": "/index.html",
-    "main.3eff892e.css.map": "/static/css/main.3eff892e.css.map",
-    "main.6a5908b6.js.map": "/static/js/main.6a5908b6.js.map"
+    "main.aa3ca233.css.map": "/static/css/main.aa3ca233.css.map",
+    "main.57c6fd07.js.map": "/static/js/main.57c6fd07.js.map"
   },
   "entrypoints": [
-    "static/css/main.3eff892e.css",
-    "static/js/main.6a5908b6.js"
+    "static/css/main.aa3ca233.css",
+    "static/js/main.57c6fd07.js"
   ]
 }
