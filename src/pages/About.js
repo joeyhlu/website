@@ -5,7 +5,7 @@ import '../styles/About.css';
 
 const About = () => {
   return (
-    <PageLayout title="me">
+    <PageLayout title="About me">
       <div className="about-content">
         <div className="about-header">
           <img src="/PersonalImage.png" alt="Joey Lu" className="about-photo" />
@@ -33,7 +33,7 @@ const About = () => {
         </div>
 
         <Link to="/projects" className="about-projects-banner">
-          <span className="about-projects-banner-text">stuff i&apos;ve built</span>
+          <span className="about-projects-banner-text">See my projects</span>
           <span className="about-projects-banner-arrow">&rarr;</span>
         </Link>
 

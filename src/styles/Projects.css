@@ -26,9 +26,10 @@
 
 .project-card-img {
   position: relative;
+  width: 100%;
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  border-radius: 8px;
+  border-radius: 14px;
   border: 1px solid var(--border);
   background: var(--bg-card);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
@@ -68,17 +69,23 @@
   background-size: 16px 16px;
 }
 
+[data-project="stockfish"] .project-tile {
+  background-color: #e6ebf2;
+  background-image: conic-gradient(#40577909 25%, transparent 0 50%, #40577909 0 75%, transparent 0);
+  background-size: 48px 48px;
+}
+[data-project="muse-spark-kernels"] .project-tile { background-color: #f6e7dc; }
+
 .project-tile-title {
-  font-size: 2rem;
-  font-weight: 600;
+  font: 400 3rem var(--display);
   letter-spacing: -0.04em;
   line-height: 1.1;
   color: var(--text-primary);
 }
 
 .project-tile-caption {
-  font-size: 0.75rem;
-  color: var(--text-muted);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
 }
 
 .project-tile--modal {
@@ -141,7 +148,8 @@
 }
 
 .project-name {
-  font-size: 0.9375rem;
+  font-size: 1.07rem;
+  letter-spacing: -.025em;
   font-weight: 600;
   color: var(--text-primary);
   margin-top: 0.75rem;
@@ -204,7 +212,7 @@
 .project-modal {
   position: relative;
   width: 100%;
-  max-width: 860px;
+  max-width: 720px;
   max-height: calc(100vh - 3rem);
   overflow-y: auto;
   background: var(--bg-primary);

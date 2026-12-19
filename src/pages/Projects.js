@@ -60,11 +60,10 @@ const projects = [
     id: 'valuedex',
     name: 'ValueDex',
     repoUrl: 'https://github.com/jkhatri23/Valuedex',
-    demoUrl: 'https://valuedex.ca',
     image: imgValuedex,
     description: 'Pokémon card value predictor that uses historical market data and ML to forecast prices. 1000+ users.',
     detail:
-      'Full-stack app: Next.js 14, TypeScript, Tailwind, Recharts on the frontend; FastAPI, SQLAlchemy, Pandas, scikit-learn on the backend. SQLite for dev, PostgreSQL for prod. Search cards, price history, predictions, and investment-style ratings via a documented API. Live at valuedex.ca.',
+      'Full-stack app: Next.js 14, TypeScript, Tailwind, Recharts on the frontend; FastAPI, SQLAlchemy, Pandas, scikit-learn on the backend. SQLite for dev, PostgreSQL for prod. Search cards, price history, predictions, and investment-style ratings via a documented API.',
     tags: ['Next.js', 'TypeScript', 'FastAPI', 'ML', 'PostgreSQL'],
     starSource: { owner: 'jkhatri23', repo: 'Valuedex' },
   },
@@ -268,7 +267,7 @@ const Projects = () => {
     project.starSource ? stars[`${project.starSource.owner}/${project.starSource.repo}`] : undefined;
 
   return (
-    <PageLayout title="stuff i've built">
+    <PageLayout title="Projects">
       <div className="projects-grid">
         {projects.map(project => {
           const starCount = starsFor(project);
@@ -277,6 +276,7 @@ const Projects = () => {
               key={project.id}
               type="button"
               className="project-card"
+              data-project={project.id}
               onClick={() => setOpenId(project.id)}
             >
               <div className="project-card-img">
@@ -299,7 +299,7 @@ const Projects = () => {
               </div>
               <div className="project-card-footer">
                 <span className="project-card-more">
-                  view details <span className="project-card-more-arrow">&rarr;</span>
+                  View details <span className="project-card-more-arrow">&rarr;</span>
                 </span>
               </div>
             </button>
