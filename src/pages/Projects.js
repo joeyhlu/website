@@ -12,12 +12,29 @@ import imgTracksite from '../assets/project-previews/tracksite.png';
 import imgSoundVeil from '../assets/project-previews/SoundVeil.png';
 import imgStubook from '../assets/project-previews/stubook_master.png';
 import imgWebsite from '../assets/project-previews/website.png';
+import imgNotionOracle from '../assets/project-previews/notion-oracle.png';
+import imgCotaxai from '../assets/project-previews/cotaxai.jpg';
 import '../styles/Projects.css';
 
+// A project needs either `image` (a screenshot) or `tile` (a text preview for
+// projects with nothing to screenshot). `detail`, `repoUrl` and `demoUrl` are optional.
 const projects = [
+  {
+    id: 'muse-spark-kernels',
+    name: 'Muse Spark Kernel Challenge',
+    repoUrl: 'https://github.com/joeyhlu/okc-muse-kernels',
+    tile: { title: '2.28x', caption: 'decode-layer speedup on an H200' },
+    description:
+      "Meta's GPU competition. 2.28x on the CUDA kernel track and 2.24x faster than stock SGLang on the serving track.",
+    detail:
+      'Open Kernel Challenge 2026. Kernel track: CUDA kernels for one decode step of a Muse Spark Open layer (an 816B MoE with NVFP4 experts) on an NVIDIA H200, covering dense BF16 projections, grouped MoE kernels that dequantize the NVFP4 weights in registers, attention decode over the FP8 KV cache, and fused norms and residuals. Final score 2.28x over the reference implementation, with 13 of 13 checks passing. Serving track: SGLang patches that ran 2.24x faster than stock on 8x H200.',
+    tags: ['CUDA', 'Python', 'SGLang'],
+    starSource: { owner: 'joeyhlu', repo: 'okc-muse-kernels' },
+  },
   {
     id: 'pawtrace',
     name: 'PawTrace',
+    repoUrl: 'https://github.com/joeyhlu/htn',
     demoUrl: 'https://devpost.com/software/tailsignal',
     demoLabel: 'devpost',
     image: imgPawtrace,
@@ -25,6 +42,7 @@ const projects = [
     detail:
       'PawTrace combines community sightings and available camera footage to determine where a lost pet is most likely to be, turning scattered reports into a focused search area on a live map.',
     tags: ['Python', 'Elasticsearch', 'Node.js'],
+    starSource: { owner: 'joeyhlu', repo: 'htn' },
   },
   {
     id: 'valuedex',
@@ -39,15 +57,36 @@ const projects = [
     starSource: { owner: 'jkhatri23', repo: 'Valuedex' },
   },
   {
+    id: 'notion-oracle',
+    name: 'Notion Oracle',
+    repoUrl: 'https://github.com/joeyhlu/notion-oracle',
+    demoUrl: 'https://joeyhlu.github.io/notion-oracle/',
+    demoLabel: 'download',
+    image: imgNotionOracle,
+    description:
+      'AI assistant for Notion that runs on your own Claude or ChatGPT subscription. No Notion AI add-on, no API credits.',
+    detail:
+      'Ask in plain language and it reads, writes, and edits your Notion pages in place. The desktop app for Mac, Windows, and Linux is a floating overlay next to Notion that uses your Claude or ChatGPT sign-in and reaches the whole workspace through a Notion integration. There is also a browser extension for Chrome, Edge, Brave, and Arc that adds an AI menu and a chat window inside notion.so.',
+    tags: ['TypeScript', 'Electron', 'Chrome Extension'],
+    starSource: { owner: 'joeyhlu', repo: 'notion-oracle' },
+  },
+  {
+    id: 'podium',
+    name: 'Podium',
+    tile: { title: 'podium', caption: 'in progress' },
+    description: 'Public speaking practice in VR for Apple Vision Pro. Currently building.',
+    tags: ['Swift', 'visionOS'],
+  },
+  {
     id: 'visualise-it',
     name: 'Visualise It',
-    repoUrl: 'https://github.com/joeyhlu/qhacks2025',
+    repoUrl: 'https://github.com/joeyhlu/visualizeIT',
     image: imgQhacks,
     description: 'Real-time design visualisation with GenAI. QHacks Best Mayor\'s Innovation Challenge.',
     detail:
       'Python pipeline with PyTorch, OpenCV, and Hugging Face; LLM/GenAI APIs for generative features; dynamic masking from pose landmarks, segmentation, and contours with homography for aligned real-time overlays.',
     tags: ['Python', 'PyTorch', 'OpenCV', 'HuggingFace'],
-    starSource: { owner: 'joeyhlu', repo: 'qhacks2025' },
+    starSource: { owner: 'joeyhlu', repo: 'visualizeIT' },
   },
   {
     id: 'cardiq',
@@ -94,6 +133,24 @@ const projects = [
     starSource: { owner: 'joeyhlu', repo: 'uofthacks' },
   },
   {
+    id: 'pitch-rush',
+    name: 'Pitch Rush',
+    tile: { title: 'pitch rush', caption: 'roblox' },
+    description: 'Arcade football on Roblox.',
+    tags: ['Roblox', 'Luau'],
+  },
+  {
+    id: 'cotaxai',
+    name: 'CoTaxAI',
+    repoUrl: 'https://github.com/joeyhlu/taxchatbot',
+    image: imgCotaxai,
+    description: 'Tax assistant chat interface that answers basic tax questions.',
+    detail:
+      'Chat UI for basic tax questions, built with Next.js, Tailwind CSS, and the AI SDK React hooks. Quick-reply chips cover topics like tax brackets, W-2 forms, the standard deduction, and filing statuses.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+    starSource: { owner: 'joeyhlu', repo: 'taxchatbot' },
+  },
+  {
     id: 'tracksite',
     name: 'Track Site',
     repoUrl: 'https://github.com/joeyhlu/tracksite',
@@ -138,6 +195,14 @@ const projects = [
     starSource: { owner: 'joeyhlu', repo: 'website' },
   },
 ];
+
+// Stands in for a screenshot. Decorative: the project name is in the heading next to it.
+const ProjectTile = ({ tile, className = '' }) => (
+  <div className={`project-tile ${className}`.trim()} aria-hidden="true">
+    <span className="project-tile-title">{tile.title}</span>
+    {tile.caption && <span className="project-tile-caption">{tile.caption}</span>}
+  </div>
+);
 
 const Projects = () => {
   const [stars, setStars] = useState({});
@@ -203,7 +268,11 @@ const Projects = () => {
               onClick={() => setOpenId(project.id)}
             >
               <div className="project-card-img">
-                <img src={project.image} alt={`${project.name} preview`} loading="lazy" />
+                {project.image ? (
+                  <img src={project.image} alt={`${project.name} preview`} loading="lazy" />
+                ) : (
+                  <ProjectTile tile={project.tile} />
+                )}
                 <span className="project-card-overlay" aria-hidden>View details</span>
               </div>
               <h3 className="project-name">
@@ -238,26 +307,32 @@ const Projects = () => {
             <button type="button" className="project-modal-close" onClick={close} aria-label="Close">
               &times;
             </button>
-            <img src={openProject.image} alt={`${openProject.name} preview`} className="project-modal-img" />
+            {openProject.image ? (
+              <img src={openProject.image} alt={`${openProject.name} preview`} className="project-modal-img" />
+            ) : (
+              <ProjectTile tile={openProject.tile} className="project-tile--modal" />
+            )}
             <div className="project-modal-body">
               <h2 id="project-modal-title">{openProject.name}</h2>
               <p className="project-desc">{openProject.description}</p>
-              <p className="project-detail">{openProject.detail}</p>
+              {openProject.detail && <p className="project-detail">{openProject.detail}</p>}
               <div className="project-tags">
                 {openProject.tags.map(tag => (
                   <span key={tag} className="tag">{tag}</span>
                 ))}
               </div>
-              <div className="project-panel-links">
-                {openProject.repoUrl && (
-                  <a href={openProject.repoUrl} target="_blank" rel="noopener noreferrer">github</a>
-                )}
-                {openProject.demoUrl && (
-                  <a href={openProject.demoUrl} target="_blank" rel="noopener noreferrer">
-                    {openProject.demoLabel || 'live site'}
-                  </a>
-                )}
-              </div>
+              {(openProject.repoUrl || openProject.demoUrl) && (
+                <div className="project-panel-links">
+                  {openProject.repoUrl && (
+                    <a href={openProject.repoUrl} target="_blank" rel="noopener noreferrer">github</a>
+                  )}
+                  {openProject.demoUrl && (
+                    <a href={openProject.demoUrl} target="_blank" rel="noopener noreferrer">
+                      {openProject.demoLabel || 'live site'}
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
           </div>
         </div>

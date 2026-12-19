@@ -27,12 +27,21 @@ const Home = () => {
         </ul>
 
         <ul className="top-list">
+          <li className="section-label">currently building:</li>
+        </ul>
+        <ul className="sub-list">
+          <li><strong>Podium</strong>, public speaking practice in VR for Apple Vision Pro</li>
+        </ul>
+
+        <ul className="top-list">
           <li className="section-label">things i&apos;ve built:</li>
         </ul>
         <ul className="sub-list">
+          <li><a href="https://github.com/joeyhlu/okc-muse-kernels" target="_blank" rel="noopener noreferrer"><strong>Muse Spark Kernel Challenge</strong></a>, CUDA kernels and LLM serving for Meta&apos;s GPU competition (2.28x and 2.24x speedups)</li>
           <li><a href="https://devpost.com/software/tailsignal" target="_blank" rel="noopener noreferrer"><strong>PawTrace</strong></a>, a missing-pet search platform (Hack the North winner)</li>
-          <li><a href="https://github.com/joeyhlu/qhacks2025" target="_blank" rel="noopener noreferrer"><strong>Visualise It</strong></a>, real-time design visualisation with GenAI (QHacks winner)</li>
+          <li><a href="https://github.com/joeyhlu/visualizeIT" target="_blank" rel="noopener noreferrer"><strong>Visualise It</strong></a>, real-time design visualisation with GenAI (QHacks winner)</li>
           <li><a href="https://valuedex.ca" target="_blank" rel="noopener noreferrer"><strong>ValueDex</strong></a>, a Pokémon card price predictor (1000+ users)</li>
+          <li><a href="https://github.com/joeyhlu/notion-oracle" target="_blank" rel="noopener noreferrer"><strong>Notion Oracle</strong></a>, an AI assistant for Notion that runs on your own Claude or ChatGPT subscription</li>
         </ul>
 
         <ul className="top-list">

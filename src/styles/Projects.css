@@ -52,6 +52,49 @@
   transform: scale(1.02);
 }
 
+/* Text preview for projects without a screenshot */
+.project-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  text-align: center;
+  background-color: var(--bg-card);
+  background-image: radial-gradient(circle, rgba(0, 0, 0, 0.055) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.project-tile-title {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.project-tile-caption {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.project-tile--modal {
+  height: auto;
+  aspect-ratio: 16 / 6;
+  border-bottom: 1px solid var(--border);
+}
+
+.project-tile--modal .project-tile-title {
+  font-size: 3rem;
+}
+
+.project-tile--modal .project-tile-caption {
+  font-size: 0.875rem;
+}
+
 .project-card-overlay {
   position: absolute;
   inset: 0;

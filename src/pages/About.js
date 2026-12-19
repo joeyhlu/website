@@ -38,6 +38,18 @@ const About = () => {
         </Link>
 
         <section className="about-section">
+          <h2>Lately</h2>
+          <ul>
+            <li>
+              Wrote CUDA kernels and SGLang serving patches for the Muse Spark Open Kernel Challenge: 2.28x on the
+              kernel track, 2.24x faster than stock on the serving track
+            </li>
+            <li>Earned a Kaggle bronze in a simulation competition with around 9,600 teams</li>
+            <li>Building Podium, public speaking practice in VR for Apple Vision Pro</li>
+          </ul>
+        </section>
+
+        <section className="about-section">
           <h2>What I work on</h2>
           <ul>
             <li>Full-stack apps with React, Next.js, and FastAPI</li>
@@ -52,11 +64,11 @@ const About = () => {
           <div className="tech-grid">
             <div className="tech-item">
               <h3>Languages</h3>
-              <p>Python, TypeScript, Java, C++, Go, SQL</p>
+              <p>Python, TypeScript, Java, C++, Go, Swift, SQL</p>
             </div>
             <div className="tech-item">
               <h3>Stack</h3>
-              <p>React, Next.js, FastAPI, Node.js, PyTorch, PostgreSQL</p>
+              <p>React, Next.js, FastAPI, Node.js, PyTorch, Flutter, PostgreSQL</p>
             </div>
             <div className="tech-item">
               <h3>Tools</h3>
