@@ -41,7 +41,7 @@ const About = () => {
           <h2>Lately</h2>
           <ul>
             <li>
-              Made Stockfish start 36% faster in a Linux VM, cutting startup time from 267 ms to 196 ms
+              Made Stockfish start 44% faster, cutting startup time from 250 ms to 139 ms
             </li>
             <li>
               Optimized Muse Spark CUDA kernels for 2.28× faster decoding and SGLang for 2.24× faster serving

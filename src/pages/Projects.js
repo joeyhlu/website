@@ -23,12 +23,12 @@ const projects = [
     id: 'stockfish',
     name: 'Stockfish',
     repoUrl: 'https://github.com/official-stockfish/Stockfish/commits/master/?author=joeyhlu',
-    demoUrl: 'https://github.com/official-stockfish/Stockfish/commit/58531ebdcf992e434fc3f6ddfcb78e1c9dc11cbb',
-    demoLabel: 'startup patch',
-    tile: { title: '36%', caption: 'faster startup in a Linux VM' },
-    description: 'Made Stockfish, the #1 chess engine on CCRL Blitz, start 36% faster in a Linux VM.',
+    demoUrl: 'https://github.com/official-stockfish/Stockfish/pull/7468',
+    demoLabel: 'bulk-read PR (in review)',
+    tile: { title: '44%', caption: 'faster startup' },
+    description: 'Made Stockfish, the #1 chess engine on CCRL Blitz, start 44% faster.',
     detail:
-      'I changed Stockfish to allocate huge pages before loading the neural network, avoiding an extra copy. In an Ubuntu 24.04 VM on an i7-11700F, startup fell from 267 ms to 196 ms with no change in search speed. My other patch fixed a NUMA configuration bug that could cause Stockfish to exit on Linux or write outside an array on Windows.',
+      'Two patches to how Stockfish loads its neural network. The first (merged) collapses memory into huge pages before writing the network, avoiding an extra copy. The second (in review) reads the layer weights in bulk instead of one at a time. Together they cut startup on Linux from 250 ms to 139 ms on an i7-11700F, with no change in search speed or playing strength. I also fixed a NUMA configuration bug that could make Stockfish exit on Linux or write outside an array on Windows.',
     tags: ['C++', 'Linux', 'NUMA'],
   },
   {

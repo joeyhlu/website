@@ -4,7 +4,7 @@ import PageLayout from '../components/PageLayout';
 import '../styles/Home.css';
 
 const work = [
-  ['Stockfish', <><b>36% faster startup</b> in a Linux VM for the #1 chess engine on CCRL Blitz.</>,
+  ['Stockfish', <><b>44% faster startup</b> for the #1 chess engine on CCRL Blitz.</>,
     'https://github.com/official-stockfish/Stockfish/commits/master/?author=joeyhlu',
     'M5 21h14M6 18h12C19 9 16 5 11 4L8 2v4l-5 7 3 2 6-5c0 4-5 4-6 8ZM9 8h.2'],
   ['Muse Spark', <>Optimized CUDA kernels for <b>2.28× faster decoding</b> and SGLang for <b>2.24× faster serving</b> on H200s.</>,
