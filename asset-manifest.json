@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.3eff892e.css",
-    "main.js": "/static/js/main.a2ea5ddc.js",
+    "main.js": "/static/js/main.6a5908b6.js",
     "static/media/SoundVeil.png": "/static/media/SoundVeil.3c98bf33fedaf8cdc719.png",
     "static/media/website.png": "/static/media/website.1313fd61c46b6e1d2273.png",
     "static/media/stubook_master.png": "/static/media/stubook_master.58cce9016cde0a317c51.png",
@@ -17,10 +17,10 @@
     "static/media/quantara.png": "/static/media/quantara.d7624ae690f49d7744bd.png",
     "index.html": "/index.html",
     "main.3eff892e.css.map": "/static/css/main.3eff892e.css.map",
-    "main.a2ea5ddc.js.map": "/static/js/main.a2ea5ddc.js.map"
+    "main.6a5908b6.js.map": "/static/js/main.6a5908b6.js.map"
   },
   "entrypoints": [
     "static/css/main.3eff892e.css",
-    "static/js/main.a2ea5ddc.js"
+    "static/js/main.6a5908b6.js"
   ]
 }
