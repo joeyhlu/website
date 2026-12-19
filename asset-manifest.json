@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.b64eaaef.css",
-    "main.js": "/static/js/main.c9427ab5.js",
+    "main.css": "/static/css/main.3eff892e.css",
+    "main.js": "/static/js/main.a2ea5ddc.js",
     "static/media/SoundVeil.png": "/static/media/SoundVeil.3c98bf33fedaf8cdc719.png",
     "static/media/website.png": "/static/media/website.1313fd61c46b6e1d2273.png",
     "static/media/stubook_master.png": "/static/media/stubook_master.58cce9016cde0a317c51.png",
@@ -10,15 +10,17 @@
     "static/media/coursecraft.png": "/static/media/coursecraft.d6558e95707e50f08406.png",
     "static/media/tracksite.png": "/static/media/tracksite.936b0441f5f05f7d273e.png",
     "static/media/uofthacks.png": "/static/media/uofthacks.b76a6634e1c1176ce06a.png",
+    "static/media/notion-oracle.png": "/static/media/notion-oracle.26a6e744c4ed7ea8e186.png",
+    "static/media/cotaxai.jpg": "/static/media/cotaxai.de42280084dcc22558a4.jpg",
     "static/media/valuedex.png": "/static/media/valuedex.d3ff2f1e874b00f7e55e.png",
     "static/media/cardiq.png": "/static/media/cardiq.2831a8feffc8ff333846.png",
     "static/media/quantara.png": "/static/media/quantara.d7624ae690f49d7744bd.png",
     "index.html": "/index.html",
-    "main.b64eaaef.css.map": "/static/css/main.b64eaaef.css.map",
-    "main.c9427ab5.js.map": "/static/js/main.c9427ab5.js.map"
+    "main.3eff892e.css.map": "/static/css/main.3eff892e.css.map",
+    "main.a2ea5ddc.js.map": "/static/js/main.a2ea5ddc.js.map"
   },
   "entrypoints": [
-    "static/css/main.b64eaaef.css",
-    "static/js/main.c9427ab5.js"
+    "static/css/main.3eff892e.css",
+    "static/js/main.a2ea5ddc.js"
   ]
 }
