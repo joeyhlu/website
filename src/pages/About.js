@@ -41,8 +41,10 @@ const About = () => {
           <h2>Lately</h2>
           <ul>
             <li>
-              Wrote CUDA kernels and SGLang serving patches for the Muse Spark Open Kernel Challenge: 2.28x on the
-              kernel track, 2.24x faster than stock on the serving track
+              Made Stockfish start 36% faster in a Linux VM, cutting startup time from 267 ms to 196 ms
+            </li>
+            <li>
+              Optimized Muse Spark CUDA kernels for 2.28× faster decoding and SGLang for 2.24× faster serving
             </li>
             <li>Earned a Kaggle bronze in a simulation competition with around 9,600 teams</li>
             <li>Building Podium, public speaking practice in VR for Apple Vision Pro</li>

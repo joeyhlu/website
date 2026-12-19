@@ -25,8 +25,8 @@ const projects = [
     repoUrl: 'https://github.com/official-stockfish/Stockfish/commits/master/?author=joeyhlu',
     demoUrl: 'https://github.com/official-stockfish/Stockfish/commit/58531ebdcf992e434fc3f6ddfcb78e1c9dc11cbb',
     demoLabel: 'startup patch',
-    tile: { title: '−71 ms', caption: 'startup time in a Linux VM' },
-    description: 'Contributed two C++ patches to the chess engine. Sped up Linux startup and fixed how Stockfish handles invalid CPU IDs.',
+    tile: { title: '36%', caption: 'faster startup in a Linux VM' },
+    description: 'Made Stockfish, the #1 chess engine on CCRL Blitz, start 36% faster in a Linux VM.',
     detail:
       'I changed Stockfish to allocate huge pages before loading the neural network, avoiding an extra copy. In an Ubuntu 24.04 VM on an i7-11700F, startup fell from 267 ms to 196 ms with no change in search speed. My other patch fixed a NUMA configuration bug that could cause Stockfish to exit on Linux or write outside an array on Windows.',
     tags: ['C++', 'Linux', 'NUMA'],
@@ -35,11 +35,11 @@ const projects = [
     id: 'muse-spark-kernels',
     name: 'Muse Spark Kernel Challenge',
     repoUrl: 'https://github.com/joeyhlu/okc-muse-kernels',
-    tile: { title: '2.28x', caption: 'decode-layer speedup on an H200' },
+    tile: { title: '2.28×', caption: 'decode-layer speedup on an H200' },
     description:
-      "Meta's GPU competition. 2.28x on the CUDA kernel track and 2.24x faster than stock SGLang on the serving track.",
+      'Optimized Muse Spark for 2.28× faster decode-layer execution on one H200 and 2.24× faster serving on eight H200s.',
     detail:
-      'Open Kernel Challenge 2026. Kernel track: CUDA kernels for one decode step of a Muse Spark Open layer (an 816B MoE with NVFP4 experts) on an NVIDIA H200, covering dense BF16 projections, grouped MoE kernels that dequantize the NVFP4 weights in registers, attention decode over the FP8 KV cache, and fused norms and residuals. Final score 2.28x over the reference implementation, with 13 of 13 checks passing. Serving track: SGLang patches that ran 2.24x faster than stock on 8x H200.',
+      'Open Kernel Challenge 2026. Kernel track: CUDA kernels for one decode step of a Muse Spark Open layer (an 816B MoE with NVFP4 experts) on an NVIDIA H200, covering dense BF16 projections, grouped MoE kernels that dequantize the NVFP4 weights in registers, attention decode over the FP8 KV cache, and fused norms and residuals. Final score 2.28× over the reference implementation, with 13 of 13 checks passing. Serving track: SGLang patches that ran 2.24× faster than stock on 8 H200s.',
     tags: ['CUDA', 'Python', 'SGLang'],
     starSource: { owner: 'joeyhlu', repo: 'okc-muse-kernels' },
   },
@@ -55,6 +55,16 @@ const projects = [
       'PawTrace combines community sightings and available camera footage to determine where a lost pet is most likely to be, turning scattered reports into a focused search area on a live map.',
     tags: ['Python', 'Elasticsearch', 'Node.js'],
     starSource: { owner: 'joeyhlu', repo: 'htn' },
+  },
+  {
+    id: 'number-theory',
+    name: 'Number Theory',
+    repoUrl: 'https://github.com/joeyhlu/conjecture-disproofs',
+    tile: { title: '16', caption: '15 conjectures disproved, 1 proved' },
+    description: 'Disproved 15 number theory conjectures and proved one. Each result comes with a Python verifier.',
+    detail: 'The collection covers sums of integers, prime factors of binomial coefficients, and bounds on prime counts. Each write-up includes a proof or a counterexample and a script you can run using only the Python standard library.',
+    tags: ['Python', 'Lean 4', 'Number theory'],
+    starSource: { owner: 'joeyhlu', repo: 'conjecture-disproofs' },
   },
   {
     id: 'valuedex',

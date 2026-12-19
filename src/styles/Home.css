@@ -70,6 +70,8 @@
 .work-row:nth-of-type(4) svg { background: #ece8f6; stroke: #705992; }
 .work-row:nth-of-type(5) svg { background: #f5ecd5; stroke: #896219; }
 .work-row:nth-of-type(6) svg { background: #ebeae6; stroke: #43433e; }
+.work-row:nth-of-type(7) svg { background: #f6e4e7; stroke: #91455a; }
+.work-row b { color: var(--text-primary); font-weight: 500; }
 .work-row span:last-child { font-size: 1.15rem; color: var(--text-muted); transition: transform .2s; }
 .work-row:hover { color: var(--text-secondary); }
 .work-row:hover strong, .work-row:hover span:last-child { color: var(--accent); }
