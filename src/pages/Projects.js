@@ -20,6 +20,18 @@ import '../styles/Projects.css';
 // projects with nothing to screenshot). `detail`, `repoUrl` and `demoUrl` are optional.
 const projects = [
   {
+    id: 'stockfish',
+    name: 'Stockfish',
+    repoUrl: 'https://github.com/official-stockfish/Stockfish/commits/master/?author=joeyhlu',
+    demoUrl: 'https://github.com/official-stockfish/Stockfish/commit/58531ebdcf992e434fc3f6ddfcb78e1c9dc11cbb',
+    demoLabel: 'startup patch',
+    tile: { title: '−71 ms', caption: 'startup time in a Linux VM' },
+    description: 'Contributed two C++ patches to the chess engine. Sped up Linux startup and fixed how Stockfish handles invalid CPU IDs.',
+    detail:
+      'I changed Stockfish to allocate huge pages before loading the neural network, avoiding an extra copy. In an Ubuntu 24.04 VM on an i7-11700F, startup fell from 267 ms to 196 ms with no change in search speed. My other patch fixed a NUMA configuration bug that could cause Stockfish to exit on Linux or write outside an array on Windows.',
+    tags: ['C++', 'Linux', 'NUMA'],
+  },
+  {
     id: 'muse-spark-kernels',
     name: 'Muse Spark Kernel Challenge',
     repoUrl: 'https://github.com/joeyhlu/okc-muse-kernels',

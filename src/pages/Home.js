@@ -34,9 +34,10 @@ const Home = () => {
         </ul>
 
         <ul className="top-list">
-          <li className="section-label">things i&apos;ve built:</li>
+          <li className="section-label">things i&apos;ve built or contributed to:</li>
         </ul>
         <ul className="sub-list">
+          <li><a href="https://github.com/official-stockfish/Stockfish/commits/master/?author=joeyhlu" target="_blank" rel="noopener noreferrer"><strong>Stockfish</strong></a>, cut chess engine startup from 267 ms to 196 ms in a Linux VM</li>
           <li><a href="https://github.com/joeyhlu/okc-muse-kernels" target="_blank" rel="noopener noreferrer"><strong>Muse Spark Kernel Challenge</strong></a>, CUDA kernels and LLM serving for Meta&apos;s GPU competition (2.28x and 2.24x speedups)</li>
           <li><a href="https://devpost.com/software/tailsignal" target="_blank" rel="noopener noreferrer"><strong>PawTrace</strong></a>, a missing-pet search platform (Hack the North winner)</li>
           <li><a href="https://github.com/joeyhlu/visualizeIT" target="_blank" rel="noopener noreferrer"><strong>Visualise It</strong></a>, real-time design visualisation with GenAI (QHacks winner)</li>
