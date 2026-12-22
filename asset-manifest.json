@@ -1,26 +1,26 @@
 {
   "files": {
-    "main.css": "/static/css/main.519c0d3e.css",
-    "main.js": "/static/js/main.e8e22806.js",
-    "static/media/SoundVeil.png": "/static/media/SoundVeil.3c98bf33fedaf8cdc719.png",
-    "static/media/website.png": "/static/media/website.1313fd61c46b6e1d2273.png",
-    "static/media/stubook_master.png": "/static/media/stubook_master.58cce9016cde0a317c51.png",
-    "static/media/pawtrace.png": "/static/media/pawtrace.0bdb5c72d4b8ce984e68.png",
-    "static/media/qhacks2025.png": "/static/media/qhacks2025.dfaa8584bc8fc76d70f4.png",
-    "static/media/coursecraft.png": "/static/media/coursecraft.d6558e95707e50f08406.png",
-    "static/media/tracksite.png": "/static/media/tracksite.936b0441f5f05f7d273e.png",
-    "static/media/uofthacks.png": "/static/media/uofthacks.b76a6634e1c1176ce06a.png",
+    "main.css": "/static/css/main.7a215307.css",
+    "main.js": "/static/js/main.10bf9986.js",
     "static/media/notion-oracle.png": "/static/media/notion-oracle.26a6e744c4ed7ea8e186.png",
+    "static/media/uofthacks.webp": "/static/media/uofthacks.3e610a3e3607aac07fb9.webp",
     "static/media/cotaxai.jpg": "/static/media/cotaxai.de42280084dcc22558a4.jpg",
+    "static/media/SoundVeil.webp": "/static/media/SoundVeil.fc20211a99dd5471a56f.webp",
     "static/media/valuedex.png": "/static/media/valuedex.d3ff2f1e874b00f7e55e.png",
     "static/media/cardiq.png": "/static/media/cardiq.2831a8feffc8ff333846.png",
     "static/media/quantara.png": "/static/media/quantara.d7624ae690f49d7744bd.png",
+    "static/media/website.webp": "/static/media/website.c1ada302fdd903c10d78.webp",
+    "static/media/stubook_master.webp": "/static/media/stubook_master.6122bb1860eea4a4c7f2.webp",
+    "static/media/pawtrace.webp": "/static/media/pawtrace.3fbc098aff8f0d0f6f07.webp",
+    "static/media/qhacks2025.webp": "/static/media/qhacks2025.63455e208514c87046a8.webp",
+    "static/media/coursecraft.webp": "/static/media/coursecraft.c6e7523be32f794c9eda.webp",
+    "static/media/tracksite.webp": "/static/media/tracksite.8259342699173649a702.webp",
     "index.html": "/index.html",
-    "main.519c0d3e.css.map": "/static/css/main.519c0d3e.css.map",
-    "main.e8e22806.js.map": "/static/js/main.e8e22806.js.map"
+    "main.7a215307.css.map": "/static/css/main.7a215307.css.map",
+    "main.10bf9986.js.map": "/static/js/main.10bf9986.js.map"
   },
   "entrypoints": [
-    "static/css/main.519c0d3e.css",
-    "static/js/main.e8e22806.js"
+    "static/css/main.7a215307.css",
+    "static/js/main.10bf9986.js"
   ]
 }
