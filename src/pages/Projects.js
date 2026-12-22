@@ -1,17 +1,16 @@
-import React, { useState, useEffect, useCallback } from 'react';
-import axios from 'axios';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import PageLayout from '../components/PageLayout';
-import imgPawtrace from '../assets/project-previews/pawtrace.png';
+import imgPawtrace from '../assets/project-previews/pawtrace.webp';
 import imgCardiq from '../assets/project-previews/cardiq.png';
 import imgValuedex from '../assets/project-previews/valuedex.png';
 import imgQuantara from '../assets/project-previews/quantara.png';
-import imgCoursecraft from '../assets/project-previews/coursecraft.png';
-import imgQhacks from '../assets/project-previews/qhacks2025.png';
-import imgUofthacks from '../assets/project-previews/uofthacks.png';
-import imgTracksite from '../assets/project-previews/tracksite.png';
-import imgSoundVeil from '../assets/project-previews/SoundVeil.png';
-import imgStubook from '../assets/project-previews/stubook_master.png';
-import imgWebsite from '../assets/project-previews/website.png';
+import imgCoursecraft from '../assets/project-previews/coursecraft.webp';
+import imgQhacks from '../assets/project-previews/qhacks2025.webp';
+import imgUofthacks from '../assets/project-previews/uofthacks.webp';
+import imgTracksite from '../assets/project-previews/tracksite.webp';
+import imgSoundVeil from '../assets/project-previews/SoundVeil.webp';
+import imgStubook from '../assets/project-previews/stubook_master.webp';
+import imgWebsite from '../assets/project-previews/website.webp';
 import imgNotionOracle from '../assets/project-previews/notion-oracle.png';
 import imgCotaxai from '../assets/project-previews/cotaxai.jpg';
 import '../styles/Projects.css';
@@ -24,7 +23,7 @@ const projects = [
     name: 'Stockfish',
     repoUrl: 'https://github.com/official-stockfish/Stockfish/commits/master/?author=joeyhlu',
     demoUrl: 'https://github.com/official-stockfish/Stockfish/pull/7482',
-    demoLabel: 'latest PR (in review)',
+    demoLabel: 'Latest PR (in review)',
     tile: { title: '79%', caption: 'faster startup' },
     description: 'Made Stockfish, the #1 chess engine on CCRL Blitz, start 79% faster.',
     detail:
@@ -41,60 +40,55 @@ const projects = [
     detail:
       'Open Kernel Challenge 2026. Kernel track: CUDA kernels for one decode step of a Muse Spark Open layer (an 816B MoE with NVFP4 experts) on an NVIDIA H200, covering dense BF16 projections, grouped MoE kernels that dequantize the NVFP4 weights in registers, attention decode over the FP8 KV cache, and fused norms and residuals. Final score 2.28× over the reference implementation, with 13 of 13 checks passing. Serving track: SGLang patches that ran 2.24× faster than stock on 8 H200s.',
     tags: ['CUDA', 'Python', 'SGLang'],
-    starSource: { owner: 'joeyhlu', repo: 'okc-muse-kernels' },
   },
   {
     id: 'pawtrace',
     name: 'PawTrace',
     repoUrl: 'https://github.com/joeyhlu/htn',
     demoUrl: 'https://devpost.com/software/tailsignal',
-    demoLabel: 'devpost',
+    demoLabel: 'Devpost',
     image: imgPawtrace,
     description: 'Missing-pet search platform. Hack the North winner.',
     detail:
       'PawTrace combines community sightings and available camera footage to determine where a lost pet is most likely to be, turning scattered reports into a focused search area on a live map.',
     tags: ['Python', 'Elasticsearch', 'Node.js'],
-    starSource: { owner: 'joeyhlu', repo: 'htn' },
   },
   {
     id: 'number-theory',
     name: 'Number Theory',
     repoUrl: 'https://github.com/joeyhlu/conjecture-disproofs',
-    tile: { title: '16', caption: '15 conjectures disproved, 1 proved' },
+    tile: { title: '15', caption: 'conjectures disproved, 1 proved' },
     description: 'Disproved 15 number theory conjectures and proved one. Each result comes with a Python verifier.',
     detail: 'The collection covers sums of integers, prime factors of binomial coefficients, and bounds on prime counts. Each write-up includes a proof or a counterexample and a script you can run using only the Python standard library.',
-    tags: ['Python', 'Lean 4', 'Number theory'],
-    starSource: { owner: 'joeyhlu', repo: 'conjecture-disproofs' },
+    tags: ['Python', 'Lean 4'],
   },
   {
     id: 'valuedex',
     name: 'ValueDex',
     repoUrl: 'https://github.com/jkhatri23/Valuedex',
     image: imgValuedex,
-    description: 'Pokémon card value predictor that uses historical market data and ML to forecast prices. 1000+ users.',
+    description: 'Pokémon card value predictor that uses historical market data and ML to forecast prices. 1,000+ users.',
     detail:
       'Full-stack app: Next.js 14, TypeScript, Tailwind, Recharts on the frontend; FastAPI, SQLAlchemy, Pandas, scikit-learn on the backend. SQLite for dev, PostgreSQL for prod. Search cards, price history, predictions, and investment-style ratings via a documented API.',
     tags: ['Next.js', 'TypeScript', 'FastAPI', 'ML', 'PostgreSQL'],
-    starSource: { owner: 'jkhatri23', repo: 'Valuedex' },
   },
   {
     id: 'notion-oracle',
     name: 'Notion Oracle',
     repoUrl: 'https://github.com/joeyhlu/notion-oracle',
     demoUrl: 'https://joeyhlu.github.io/notion-oracle/',
-    demoLabel: 'download',
+    demoLabel: 'Download',
     image: imgNotionOracle,
     description:
       'AI assistant for Notion that runs on your own Claude or ChatGPT subscription. No Notion AI add-on, no API credits.',
     detail:
       'Ask in plain language and it reads, writes, and edits your Notion pages in place. The desktop app for Mac, Windows, and Linux is a floating overlay next to Notion that uses your Claude or ChatGPT sign-in and reaches the whole workspace through a Notion integration. There is also a browser extension for Chrome, Edge, Brave, and Arc that adds an AI menu and a chat window inside notion.so.',
     tags: ['TypeScript', 'Electron', 'Chrome Extension'],
-    starSource: { owner: 'joeyhlu', repo: 'notion-oracle' },
   },
   {
     id: 'podium',
     name: 'Podium',
-    tile: { title: 'podium', caption: 'in progress' },
+    tile: { title: 'Podium', caption: 'In progress' },
     description: 'Public speaking practice in VR for Apple Vision Pro. Currently building.',
     tags: ['Swift', 'visionOS'],
   },
@@ -106,8 +100,7 @@ const projects = [
     description: 'Real-time design visualisation with GenAI. QHacks Best Mayor\'s Innovation Challenge.',
     detail:
       'Python pipeline with PyTorch, OpenCV, and Hugging Face; LLM/GenAI APIs for generative features; dynamic masking from pose landmarks, segmentation, and contours with homography for aligned real-time overlays.',
-    tags: ['Python', 'PyTorch', 'OpenCV', 'HuggingFace'],
-    starSource: { owner: 'joeyhlu', repo: 'visualizeIT' },
+    tags: ['Python', 'PyTorch', 'OpenCV', 'Hugging Face'],
   },
   {
     id: 'cardiq',
@@ -118,7 +111,6 @@ const projects = [
     detail:
       'You set a priority order for your bills, and CardIQ compares your cards on rewards, bonus progress, fees, utilization, available credit, and risk. You can also describe your goals in plain language, like keeping utilization low before a mortgage application.',
     tags: ['Python', 'FastAPI', 'Next.js', 'TypeScript'],
-    starSource: { owner: 'cursingparrot4', repo: 'HT6-Payment-Optimization' },
   },
   {
     id: 'quantara',
@@ -129,7 +121,6 @@ const projects = [
     detail:
       'FastAPI backend for cashflow, forecasting, anomaly detection, Plaid, and streaming alerts; React/Next.js dashboards and chatbots; Dockerized ingestion, sentiment, and execution services for low-latency workflows.',
     tags: ['TypeScript', 'Next.js', 'FastAPI', 'Docker', 'TensorFlow'],
-    starSource: { owner: 'achitaan', repo: 'Quantara' },
   },
   {
     id: 'coursecraft',
@@ -140,7 +131,6 @@ const projects = [
     detail:
       'Describe the semester you want, like no 8 AMs or no back-to-backs, and CourseCraft builds a schedule without conflicts. No clicking through dropdowns or testing sections by hand.',
     tags: ['Node.js', 'Express', 'JavaScript'],
-    starSource: { owner: 'joeyhlu', repo: 'coursecraft' },
   },
   {
     id: 'proteccapi',
@@ -151,12 +141,11 @@ const projects = [
     detail:
       'Developer tooling to reduce accidental key leaks in repos and local workflows; shipped as an NPM package and editor integration for UofTHacks 12.',
     tags: ['Node.js', 'React', 'CSS'],
-    starSource: { owner: 'joeyhlu', repo: 'uofthacks' },
   },
   {
     id: 'pitch-rush',
     name: 'Pitch Rush',
-    tile: { title: 'pitch rush', caption: 'roblox' },
+    tile: { title: 'Pitch Rush', caption: 'Roblox game' },
     description: 'Arcade football on Roblox.',
     tags: ['Roblox', 'Luau'],
   },
@@ -169,7 +158,6 @@ const projects = [
     detail:
       'Chat UI for basic tax questions, built with Next.js, Tailwind CSS, and the AI SDK React hooks. Quick-reply chips cover topics like tax brackets, W-2 forms, the standard deduction, and filing statuses.',
     tags: ['Next.js', 'TypeScript', 'Tailwind CSS'],
-    starSource: { owner: 'joeyhlu', repo: 'taxchatbot' },
   },
   {
     id: 'tracksite',
@@ -180,7 +168,6 @@ const projects = [
     detail:
       'Save links quickly and sort them into folders. The backend is FastAPI with a MySQL database.',
     tags: ['React', 'FastAPI', 'MySQL'],
-    starSource: { owner: 'joeyhlu', repo: 'tracksite' },
   },
   {
     id: 'soundveil',
@@ -191,7 +178,6 @@ const projects = [
     detail:
       'React and Node.js tooling to embed and recover hidden payloads in audio; explores encoding strategies and a simple UI for experimenting with steganography on WAV or browser-friendly formats.',
     tags: ['React', 'Node.js'],
-    starSource: { owner: 'joeyhlu', repo: 'SoundVeil' },
   },
   {
     id: 'stubook',
@@ -202,7 +188,6 @@ const projects = [
     detail:
       'Mobile study companion built with Flutter and native pieces (Swift/Kotlin) where needed; local and cloud-friendly patterns for notes, decks, and session tracking with a NoSQL-oriented data model.',
     tags: ['Swift', 'Flutter', 'Kotlin', 'NoSQL'],
-    starSource: { owner: 'joeyhlu', repo: 'stubook_master' },
   },
   {
     id: 'personal-website',
@@ -213,7 +198,6 @@ const projects = [
     detail:
       'Built with React and hosted on GitHub Pages.',
     tags: ['React', 'JavaScript'],
-    starSource: { owner: 'joeyhlu', repo: 'website' },
   },
 ];
 
@@ -226,41 +210,15 @@ const ProjectTile = ({ tile, className = '' }) => (
 );
 
 const Projects = () => {
-  const [stars, setStars] = useState({});
   const [openId, setOpenId] = useState(null);
 
-  useEffect(() => {
-    const fetchStars = async () => {
-      try {
-        const response = await axios.get('https://api.github.com/users/joeyhlu/repos?per_page=100');
-        const starMap = {};
-        response.data.forEach(repo => {
-          starMap[`joeyhlu/${repo.name}`] = repo.stargazers_count;
-        });
-        try {
-          const vd = await axios.get('https://api.github.com/repos/jkhatri23/Valuedex');
-          starMap['jkhatri23/Valuedex'] = vd.data.stargazers_count;
-        } catch {
-          /* optional */
-        }
-        try {
-          const qa = await axios.get('https://api.github.com/repos/achitaan/Quantara');
-          starMap['achitaan/Quantara'] = qa.data.stargazers_count;
-        } catch {
-          /* optional */
-        }
-        setStars(starMap);
-      } catch (error) {
-        console.error('Error fetching repositories:', error);
-      }
-    };
-    fetchStars();
-  }, []);
-
+  const closeRef = useRef(null);
   const close = useCallback(() => setOpenId(null), []);
 
   useEffect(() => {
     if (!openId) return undefined;
+    const opener = document.activeElement;
+    closeRef.current?.focus();
     const onKey = e => {
       if (e.key === 'Escape') close();
     };
@@ -269,42 +227,35 @@ const Projects = () => {
     return () => {
       document.removeEventListener('keydown', onKey);
       document.body.style.overflow = '';
+      opener?.focus();
     };
   }, [openId, close]);
 
   const openProject = projects.find(p => p.id === openId);
-  const starsFor = project =>
-    project.starSource ? stars[`${project.starSource.owner}/${project.starSource.repo}`] : undefined;
 
   return (
     <PageLayout title="Projects">
       <div className="projects-grid">
-        {projects.map(project => {
-          const starCount = starsFor(project);
-          return (
-            <button
-              key={project.id}
-              type="button"
-              className="project-card"
-              data-project={project.id}
-              onClick={() => setOpenId(project.id)}
-            >
-              <div className="project-card-img">
-                {project.image ? (
-                  <img src={project.image} alt={`${project.name} preview`} loading="lazy" />
-                ) : (
-                  <ProjectTile tile={project.tile} />
-                )}
-              </div>
-              <h3 className="project-name">
-                {project.name}
-                {starCount > 0 && <span className="project-stars">{starCount}</span>}
-              </h3>
-              <p className="project-desc">{project.description}</p>
-              <p className="project-tags">{project.tags.join(', ')}</p>
-            </button>
-          );
-        })}
+        {projects.map(project => (
+          <button
+            key={project.id}
+            type="button"
+            className="project-card"
+            data-project={project.id}
+            onClick={() => setOpenId(project.id)}
+          >
+            <div className="project-card-img">
+              {project.image ? (
+                <img src={project.image} alt={`${project.name} preview`} loading="lazy" />
+              ) : (
+                <ProjectTile tile={project.tile} />
+              )}
+            </div>
+            <h3 className="project-name">{project.name}</h3>
+            <p className="project-desc">{project.description}</p>
+            <p className="project-tags">{project.tags.join(', ')}</p>
+          </button>
+        ))}
       </div>
 
       {openProject && (
@@ -316,7 +267,7 @@ const Projects = () => {
             aria-labelledby="project-modal-title"
             onClick={e => e.stopPropagation()}
           >
-            <button type="button" className="project-modal-close" onClick={close} aria-label="Close">
+            <button ref={closeRef} type="button" className="project-modal-close" onClick={close} aria-label="Close">
               &times;
             </button>
             {openProject.image ? (
@@ -332,11 +283,11 @@ const Projects = () => {
               {(openProject.repoUrl || openProject.demoUrl) && (
                 <div className="project-panel-links">
                   {openProject.repoUrl && (
-                    <a href={openProject.repoUrl} target="_blank" rel="noopener noreferrer">github</a>
+                    <a href={openProject.repoUrl} target="_blank" rel="noopener noreferrer">GitHub</a>
                   )}
                   {openProject.demoUrl && (
                     <a href={openProject.demoUrl} target="_blank" rel="noopener noreferrer">
-                      {openProject.demoLabel || 'live site'}
+                      {openProject.demoLabel || 'Live site'}
                     </a>
                   )}
                 </div>

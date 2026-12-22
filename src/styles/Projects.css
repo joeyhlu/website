@@ -27,12 +27,12 @@
 .project-card-img {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: 6px;
   border: 1px solid var(--border);
   background: var(--bg-card);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color 0.2s ease;
 }
 
 .project-card-img img {
@@ -41,7 +41,6 @@
   height: 100%;
   object-fit: cover;
   object-position: top center;
-  transition: transform 0.3s ease;
 }
 
 .project-card:hover .project-name { color: var(--accent); }
@@ -63,7 +62,6 @@
   text-align: center;
   background-color: #efede5;
 }
-
 
 .project-tile-title {
   font: 400 3rem var(--display);
@@ -93,23 +91,11 @@
 
 .project-name {
   font-size: 1.07rem;
-  letter-spacing: -.025em;
+  letter-spacing: -.01em;
   font-weight: 600;
   color: var(--text-primary);
   margin-top: 0.75rem;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.project-stars {
-  font-size: 0.75rem;
-  font-weight: 400;
-  color: var(--text-muted);
-}
-
-.project-stars::before {
-  content: '\2605 ';
+  transition: color .18s ease;
 }
 
 .project-desc {
@@ -160,8 +146,7 @@
 }
 
 .project-modal-body h2 {
-  font-size: 1.25rem;
-  font-weight: 600;
+  font: 400 1.6rem/1.25 var(--display);
   letter-spacing: -0.02em;
   color: var(--text-primary);
 }

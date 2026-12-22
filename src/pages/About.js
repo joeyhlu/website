@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import PageLayout from '../components/PageLayout';
 import '../styles/About.css';
 
@@ -11,14 +10,14 @@ const About = () => {
           <img src="/PersonalImage.png" alt="Joey Lu" className="about-photo" />
           <div className="about-intro">
             <p>
-              I&apos;m <strong>Joey</strong>, a Computer Science student at the{' '}
+              I’m Joey, a Computer Science student at the{' '}
               <a href="https://uwaterloo.ca" target="_blank" rel="noopener noreferrer">University of Waterloo</a>.
               I build full-stack apps, data pipelines, and AI tools.
             </p>
             <p>
-              Right now I&apos;m a <strong>Software Engineering Intern</strong> at{' '}
+              Right now I’m a Software Engineering Intern at{' '}
               <a href="https://www.telus.com" target="_blank" rel="noopener noreferrer">TELUS</a> and a{' '}
-              <strong>Claude Campus Ambassador</strong> with{' '}
+              Claude Campus Ambassador with{' '}
               <a href="https://anthropic.com" target="_blank" rel="noopener noreferrer">Anthropic</a>.
             </p>
             <p>
@@ -31,10 +30,6 @@ const About = () => {
             </p>
           </div>
         </div>
-
-        <Link to="/projects" className="about-projects-banner">
-          <span className="about-projects-banner-text">See my projects</span>
-        </Link>
 
         <section className="about-section">
           <h2>Lately</h2>
@@ -70,14 +65,11 @@ const About = () => {
 
         <section className="about-section">
           <h2>Say hi</h2>
-          <p className="contact-text">
-            Always happy to chat about internships, projects, or ideas.
+          <p className="about-intro">
+            Always happy to chat about internships, projects, or ideas.{' '}
+            <a href="mailto:lujoey886@gmail.com">Email me</a> or find me on{' '}
+            <a href="https://www.linkedin.com/in/joey-lu-451329309/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
           </p>
-          <div className="contact-links">
-            <a href="mailto:lujoey886@gmail.com">Email</a>
-            <a href="https://www.linkedin.com/in/joey-lu-451329309/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="https://www.github.com/joeyhlu" target="_blank" rel="noopener noreferrer">GitHub</a>
-          </div>
         </section>
       </div>
     </PageLayout>
