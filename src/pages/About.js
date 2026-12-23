@@ -35,7 +35,7 @@ const About = () => {
           <h2>Lately</h2>
           <ul>
             <li>
-              Made Stockfish, the #1 chess engine on CCRL Blitz, start 79% faster
+              Made Stockfish, the #1 chess engine on CCRL Blitz, 3.2 Elo stronger and 79% faster to start
             </li>
             <li>
               Optimized Muse Spark CUDA kernels for 2.28× faster decoding and SGLang for 2.24× faster serving

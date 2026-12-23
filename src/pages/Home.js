@@ -5,7 +5,7 @@ import '../styles/Home.css';
 
 // [name, result, description, url, icon path]
 const work = [
-  ['Stockfish', '79% faster startup', 'Startup patches for the #1 chess engine on CCRL Blitz.',
+  ['Stockfish', '+3.2 Elo, 79% faster startup', 'Merged patches for the #1 chess engine on CCRL Blitz.',
     'https://github.com/official-stockfish/Stockfish/commits/master/?author=joeyhlu',
     'M5 21h14M6 18h12C19 9 16 5 11 4L8 2v4l-5 7 3 2 6-5c0 4-5 4-6 8ZM9 8h.2'],
   ['Muse Spark', '2.28× faster decoding', 'CUDA kernels for the H200, plus 2.24× faster serving in SGLang.',

@@ -22,12 +22,12 @@ const projects = [
     id: 'stockfish',
     name: 'Stockfish',
     repoUrl: 'https://github.com/official-stockfish/Stockfish/commits/master/?author=joeyhlu',
-    demoUrl: 'https://github.com/official-stockfish/Stockfish/pull/7482',
-    demoLabel: 'Latest PR (in review)',
-    tile: { title: '79%', caption: 'faster startup' },
-    description: 'Made Stockfish, the #1 chess engine on CCRL Blitz, start 79% faster.',
+    demoUrl: 'https://github.com/official-stockfish/Stockfish/pull/7488',
+    demoLabel: 'Elo patch',
+    tile: { title: '+3.2 Elo', caption: 'and 79% faster startup' },
+    description: 'Made Stockfish, the #1 chess engine on CCRL Blitz, 3.2 Elo stronger and 79% faster to start.',
     detail:
-      'Four patches to how Stockfish loads its neural network. Three are merged: collapsing shared memory into huge pages before writing the network, reading the layer weights in bulk, and using large pages for the temporary copy. The fourth (in review) loads the network straight into shared memory. Together they cut startup on Linux from 267 ms to 57 ms on an i7-11700F, with no change in search speed or playing strength. I also fixed a NUMA configuration bug that could make Stockfish exit on Linux or write outside an array on Windows.',
+      'Six merged patches. One stops GCC from keeping duplicate copies of the neural network’s accumulator registers, which makes search about 1% faster on GCC builds and measured +3.2 Elo over 28,960 test games. Four speed up loading the network: collapsing shared memory into huge pages before writing the network, reading the layer weights in bulk, using large pages for the temporary copy, and loading the network straight into shared memory. Together they cut startup on Linux from 267 ms to 57 ms on an i7-11700F. The last fixes a NUMA configuration bug that could make Stockfish exit on Linux or write outside an array on Windows.',
     tags: ['C++', 'Linux', 'NUMA'],
   },
   {
