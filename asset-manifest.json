@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.7a215307.css",
-    "main.js": "/static/js/main.10bf9986.js",
+    "main.js": "/static/js/main.7548dca6.js",
     "static/media/notion-oracle.png": "/static/media/notion-oracle.26a6e744c4ed7ea8e186.png",
     "static/media/uofthacks.webp": "/static/media/uofthacks.3e610a3e3607aac07fb9.webp",
     "static/media/cotaxai.jpg": "/static/media/cotaxai.de42280084dcc22558a4.jpg",
@@ -17,10 +17,10 @@
     "static/media/tracksite.webp": "/static/media/tracksite.8259342699173649a702.webp",
     "index.html": "/index.html",
     "main.7a215307.css.map": "/static/css/main.7a215307.css.map",
-    "main.10bf9986.js.map": "/static/js/main.10bf9986.js.map"
+    "main.7548dca6.js.map": "/static/js/main.7548dca6.js.map"
   },
   "entrypoints": [
     "static/css/main.7a215307.css",
-    "static/js/main.10bf9986.js"
+    "static/js/main.7548dca6.js"
   ]
 }
